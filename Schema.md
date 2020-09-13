@@ -6,3 +6,13 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+
+### movies
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| year        | integer   | not null              |
+| rating      | string    | not null              |
+| description | text      | not null              |
