@@ -9,12 +9,12 @@
 
 ### movies
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| year        | integer   | not null              |
-| rating      | string    | not null              |
-| description | text      | not null              |
-| genre_id    | integer   | foreign key, indexed  |
+| column name | data type | details                         |
+|-------------|-----------|---------------------------------|
+| id          | integer   | not null, primary key           |
+| title       | string    | not null                        |
+| year        | integer   | not null                        |
+| rating      | string    | not null                        |
+| description | text      | not null                        |
+| genre_id    | integer   | not null, foreign key, indexed  |
 
