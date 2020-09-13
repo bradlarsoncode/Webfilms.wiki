@@ -7,7 +7,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
-### movies
+### movie
 
 | column name | data type | details                         |
 |-------------|-----------|---------------------------------|
@@ -18,10 +18,12 @@
 | description | text      | not null                        |
 | genre_id    | integer   | not null, foreign key, indexed  |
 
-### genre (joins)
+### film info (joins)
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | genre_id    | integer   | not null, foreign key, indexed |
 | movie_id    | integer   | not null, foreign key, indexed |
+| actor_id    | integer   | not null, foreign key, indexed |
+| director_id | integer   | not null, foreign key, indexed |
 
