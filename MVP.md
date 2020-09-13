@@ -31,7 +31,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 ## 7. Production README(1 day)
 
-## 8. User Profile
+## 8. User Profile (bonus)
 * User can change email and/or password
 * User can pick favorite genres, actors or directors and those films will be featured at the top of the home index page 
 * User's thumb up and thumb downs can be viewed
