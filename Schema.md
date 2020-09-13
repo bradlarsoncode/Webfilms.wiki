@@ -16,3 +16,5 @@
 | year        | integer   | not null              |
 | rating      | string    | not null              |
 | description | text      | not null              |
+| genre_id    | integer   | foreign key, indexed  |
+
