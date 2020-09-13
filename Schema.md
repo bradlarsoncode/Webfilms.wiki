@@ -27,3 +27,12 @@
 | actor_id    | integer   | not null, foreign key, indexed |
 | director_id | integer   | not null, foreign key, indexed |
 
+### queue
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| movie_id    | integer   | not null, foreign key |
+|             |           |                       |
+
