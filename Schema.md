@@ -18,3 +18,10 @@
 | description | text      | not null                        |
 | genre_id    | integer   | not null, foreign key, indexed  |
 
+### genre (joins)
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| genre_id    | integer   | not null, foreign key, indexed |
+| movie_id    | integer   | not null, foreign key, indexed |
+
