@@ -34,5 +34,12 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
-|             |           |                       |
 
+### thumb up
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| movie_id    | integer   | not null, foreign key |
+| thumb up    | boolean   |                       |
