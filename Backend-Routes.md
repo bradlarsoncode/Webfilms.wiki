@@ -13,9 +13,12 @@
 * ```DELETE /api/session``` - Logout
 
 ### ```films```
-* ```GET /api/films``` - 
-* ```GET /api/films/:id``` - 
+* ```GET /api/films``` - Return all films
+* ```GET /api/films/:id``` - Returns a film
 
-### genres
+### ```genres```
+* ```GET /api/genres``` - Return all genres
+* ```GET /api/genres/:id``` - Returns a genre
 
-### queue
+### ```queue```
+* ```GET /api/queue``` - Returns film queue
