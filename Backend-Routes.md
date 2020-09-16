@@ -5,7 +5,7 @@
 
 ## API Endpoints
 
-## users ```
+``` ## users
 * POST /api/users
 
 ### session
