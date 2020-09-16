@@ -13,6 +13,8 @@
 * ```DELETE /api/session``` - Logout
 
 ### films
+* ```GET /api/films``` - 
+* ```GET /api/films/:id``` - 
 
 ### genres
 
