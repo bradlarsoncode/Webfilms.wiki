@@ -12,7 +12,7 @@
 * ```POST /api/session``` - Login
 * ```DELETE /api/session``` - Logout
 
-### films
+### ```films```
 * ```GET /api/films``` - 
 * ```GET /api/films/:id``` - 
 
