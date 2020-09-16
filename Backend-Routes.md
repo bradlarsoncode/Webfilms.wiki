@@ -5,10 +5,12 @@
 
 ## API Endpoints
 
-## users
-* POST /api/users
+## ```users```
+* POST /api/users - Sign up
 
 ### session
+* POST /api/session - Login
+* DELETE /api/session - Logout
 
 ### films
 
