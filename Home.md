@@ -3,7 +3,7 @@ Welcome to the Webfilms wiki!
 
 # Webfilms Design Docs
 
-* [MVP List](https://github.com/Arsoni5t/Webfilms/wiki/MVP)
+* [MVP List](https://github.com/Arsoni5t/Webfilms/wiki/mvp-list)
 
 * [Schema](https://github.com/Arsoni5t/Webfilms/wiki/Schema)
 
