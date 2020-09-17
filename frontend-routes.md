@@ -15,13 +15,17 @@ The proceeding routes, defined in ```App```, will render component between ```Na
 
 * ```/```
     * ```Splash(FilmIndex)```
+
 * ```/login```
     * ```SessionForm```
+
 * ```/signup```
     * ```SessionForm```
+
 * ```/users/:userId```
     * ```User Profile```
         * ```Thumbs```
+
 *```/films/filmId```
     * ```FilmShow```
 
