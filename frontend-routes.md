@@ -7,7 +7,7 @@ Our components are organized thusly:
         * ```NavBar```
             * ```Queue```
             * ```Search```
-            * ```Profile```
+            * ```Account```
         * main component
         * ```Footer```
 
@@ -26,6 +26,6 @@ The proceeding routes, defined in ```App```, will render component between ```Na
     * ```User Profile```
         * ```Thumbs```
 
-*```/films/filmId```
+*```/browse/filmId```
     * ```FilmShow```
 
