@@ -26,5 +26,5 @@ The proceeding routes, defined in ```App```, will render component between ```Na
     * ```User Profile```
         * ```Thumbs```
 
-*```/browse/filmId```
+* ```/browse/filmId```
     * ```FilmShow```
