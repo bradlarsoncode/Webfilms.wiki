@@ -27,4 +27,4 @@ The proceeding routes, defined in ```App```, will render component between ```Na
         * ```Thumbs```
 
 *```/browse/filmId```
-    ```FilmShow```
+    * ```FilmShow```
