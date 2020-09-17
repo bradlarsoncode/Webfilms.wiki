@@ -4,9 +4,21 @@ Our components are organized thusly:
 
 * ```Root```
     * ```App```
-        * ```Navigation```
+        * ```NavBar```
             * ```Queue```
             * ```Search```
             * ```Profile```
         * main component
         * ```Footer```
+The proceeding routes, defined in ```App```, will render component between ```NavBar``` and ```Footer```.
+
+* ```/```
+    * ```Splash```
+* ```/```
+    * ```Splash```
+* ```/```
+    * ```Splash```
+* ```/```
+    * ```Splash```
+* ```/```
+    * ```Splash```
