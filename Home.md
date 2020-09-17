@@ -10,3 +10,5 @@ Welcome to the Webfilms wiki!
 * [Sample State](https://github.com/Arsoni5t/Webfilms/wiki/Sample-State)
 
 * [Backend Routes](https://github.com/Arsoni5t/Webfilms/wiki/Backend-Routes)
+
+* [Frontend Routes](https://github.com/Arsoni5t/Webfilms/wiki/frontend-routes)
