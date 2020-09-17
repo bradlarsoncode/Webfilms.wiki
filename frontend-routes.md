@@ -1,6 +1,4 @@
 ##  frontend routes
 
-Our components are organized as follow:
+Our components are organized thusly:
 
-* Root
-  *App
