@@ -14,7 +14,7 @@ Our components are organized thusly:
 The proceeding routes, defined in ```App```, will render component between ```NavBar``` and ```Footer```.
 
 * ```/```
-    * ```Splash```
+    * ```Splash(FilmIndex)```
 * ```/login```
     * ```SessionForm```
 * ```/signup```
@@ -22,6 +22,6 @@ The proceeding routes, defined in ```App```, will render component between ```Na
 * ```/users/:userId```
     * ```User Profile```
         * ```Thumbs```
-* ```/films```
-    * ```FilmIndex```
+*```/films/filmId```
+    * ```FilmShow```
 
