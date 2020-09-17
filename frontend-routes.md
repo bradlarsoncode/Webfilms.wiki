@@ -34,3 +34,6 @@ The proceeding routes, defined in ```App```, will render component between ```Na
 
 * ```/browse/queue```
     * ```UserQueue```
+
+* ```/search```
+    * ```SearchPage```
