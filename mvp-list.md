@@ -9,7 +9,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 ## 2. New account creation, user login/logout (2 days) 
 * New Users can sign up, and existing accounts can login, logout
 * Users without an account can only access the splash page.
-* Demo login allows all functionality of logged in user.  
+* Demo login allows all functionality of logged in user.   
 
 
 ## 3. All videos index and video show page(2 days)
@@ -19,16 +19,17 @@ Avoid responsibilities...escape reality...chill. Webfilms
 * Each individual video will have a show page that displays details about the film, as well as buttons to 
   "play", "add to queue", and thumb up and thumb down(bonus feature). 
 * Hover over video on index page to pop-up the image with a description about the film 
-* A Logged in User can thumb up or thumb down a film, an unlogged in user will not see the thumbs.  
+* Film's will be display by genres. 
+* A Logged in User can thumb up or thumb down a film.(bonus)  
 
 ## 4. Genres(1 day)
 * Assign films to a genres
 * A film will have multiple genres and genres will have multiple films
 
-## 5. Video search (2 days) 
+## 5. Search landing page (2 days) 
 * User can search for films based on genre, title
 * Each genre and title have their own index page
-* Search begins as soon as you begin typing, pressing enter/return is not necessary
+* Using React's onChange event handler, search returns results as soon as you begin typing
 
 ## 6. Queue(2 days)
 * User can CREATE a list to add films
