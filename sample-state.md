@@ -22,6 +22,20 @@ entities: {
      }
   },
 
+    users: {
+     16:  {
+  	id: 16,
+	email: sample@sample.com,
+	queue: [6, 1]
+        }
+     },
+     7: {
+      	id: 7,
+	email: newuser@fakeemail.com,
+	queue: [4,16]
+    	 }
+     },
+
     queue: {
      3:  {
   	id: 2,
