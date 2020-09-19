@@ -7,7 +7,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
-### film
+### films
 
 | column name | data type | details                         |
 |-------------|-----------|---------------------------------|
@@ -18,7 +18,7 @@
 | description | text      | not null                        |
 | genre_id    | integer   | not null, foreign key, indexed  |
 
-### movie_info (joins)
+### movie_infos (joins)
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -27,7 +27,7 @@
 | actor_id    | integer   | not null, foreign key, indexed |
 | director_id | integer   | not null, foreign key, indexed |
 
-### queue
+### queues
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -35,7 +35,7 @@
 | user_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
 
-### thumb_up
+### thumb_ups
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
