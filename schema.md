@@ -6,6 +6,8 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ### films
 
@@ -17,6 +19,8 @@
 | rating      | string    | not null                        |
 | description | text      | not null                        |
 | genre_id    | integer   | not null, foreign key, indexed  |
+| created_at  | datetime  | not null                        |
+| updated_at  | datetime  | not null                        |
 
 
 ### queues
@@ -26,6 +30,8 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 ### thumb_ups
 
@@ -35,3 +41,5 @@
 | user_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
 | thumb up    | boolean   |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
