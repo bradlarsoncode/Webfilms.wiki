@@ -35,13 +35,19 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-### thumb_ups
+* index on ```user_id```
+* index on ```movie_id```
+
+### thumbs(bonus)
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
-| thumb up    | boolean   |                       |
+| thumb up    | ???       |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+* index on ```user_id```
+* index on ```movie_id```
