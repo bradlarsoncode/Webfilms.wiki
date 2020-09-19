@@ -7,14 +7,16 @@ entities: {
 	title: “Pixel Perfect”,
         description: “A woman seeks out the man of her dreams. The catch? All she has is a picture she found on the internet.”,
         rating: “PG-13”,
-        year: 2018
+        year: 2018,
+        genres: [4, 19]
      },
      2:  {
     	id: 6,
 	title: “Murder Cat”,
         description: “All cats want to murder people… Murder Cat actually does.”,
         rating: “G”,
-        year: 2020
+        year: 2020,
+        genres: [1, 13]
      }
   },
 
