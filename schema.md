@@ -18,14 +18,6 @@
 | description | text      | not null                        |
 | genre_id    | integer   | not null, foreign key, indexed  |
 
-### movie_infos (joins)
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| genre_id    | integer   | not null, foreign key, indexed |
-| movie_id    | integer   | not null, foreign key, indexed |
-| actor_id    | integer   | not null, foreign key, indexed |
-| director_id | integer   | not null, foreign key, indexed |
 
 ### queues
 
