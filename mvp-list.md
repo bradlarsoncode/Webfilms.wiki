@@ -39,6 +39,6 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 ## 8. User Profile (bonus)
 * User can change email and/or password
-* User can pick favorite genres, actors or directors and those films will be featured at the top of the home index page 
+* User can change favorite genres and those genres will be featured at the top of the home index page 
 * User's thumb up and thumb downs can be viewed
 
