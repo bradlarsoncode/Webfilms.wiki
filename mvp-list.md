@@ -8,11 +8,11 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 ## 2. New account creation, user login/logout (2 days) 
 * New Users can sign up, and existing accounts can login, logout
-* Users without an account can look at site, but if they try to watch a film or click on account profile 
-  page, it will prompt them to login or sign up
-* New Users will be prompted, when creating their account, to select genre preferences 
+* Users without an account can only access the splash page.
+* Demo login allows all functionality of logged in user.  
 
-## 3. All videos index and video show page(3 days)
+
+## 3. All videos index and video show page(2 days)
 * Logged in and and unlogged in users can view an index page with all videos
 * Films will be displayed based on preferences, some of which were selected by user when creating account, 
   and others would be added based on films viewed by the user. 
@@ -25,12 +25,12 @@ Avoid responsibilities...escape reality...chill. Webfilms
 * Assign films to a genres
 * A film will have multiple genres and genres will have multiple films
 
-## 5. Video search (3 days) 
+## 5. Video search (2 days) 
 * User can search for films based on genre, title
 * Each genre and title have their own index page
 * Search begins as soon as you begin typing, pressing enter/return is not necessary
 
-## 6. Queue(3 days)
+## 6. Queue(2 days)
 * User can CREATE a list to add films
 * User can add additional films or remove films from the list
 * Bonus: sorting feature (alphabetically, user chosen order, year...)
@@ -39,6 +39,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 ## 8. User Profile (bonus)
 * User can change email and/or password
+* New Users will be prompted, when creating their account, to select genre preferences, which will sort films with that genre to the top of the films index 
 * User can change favorite genres and those genres will be featured at the top of the home index page 
 * User's thumb up and thumb downs can be viewed
 
