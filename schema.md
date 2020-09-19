@@ -18,7 +18,7 @@
 | description | text      | not null                        |
 | genre_id    | integer   | not null, foreign key, indexed  |
 
-### movie info (joins)
+### movie_info (joins)
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -35,7 +35,7 @@
 | user_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
 
-### thumb up
+### thumb_up
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
