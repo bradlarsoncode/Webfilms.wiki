@@ -6,19 +6,20 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 ## 1. Hosting on Heroku (.5 day)
 
-## 2. New account creation, user login/logout, guest/demo login (2 days) 
-* Users can sign up, login, logout
-* Users can use a demo login to look at site without full functionality (watch videos, make queue)
+## 2. New account creation, user login/logout (2 days) 
+* New Users can sign up, and existing accounts can login, logout
+* Users without an account can look at site, but if they try to watch a film or click on account profile 
+  page, it will prompt them to login or sign up
 
 ## 3. All videos index and video show page(3 days)
-* Logged in and demo users can see an index page with all videos
+* Logged in and and unlogged in users can view an index page with all videos
 * Each individual video will have a show page that gives details about the film as well as watching capabilities
 * Hover over video on index page to pop-up the image with a description about the film 
-* User can thumb up or thumb down a film
+* A Logged in User can thumb up or thumb down a film, an unlogged in user will not see the thumbs.  
 
 ## 4. Video search (3 days) 
-* User can search for films based on genre, title, actor or director
-* Each genre, title, actor and director will have their own index page
+* User can search for films based on genre, title
+* Each genre and title have their own index page
 * Search begins as soon as you begin typing, pressing enter/return is not necessary
 
 ## 5. Queue(3 days)
