@@ -16,22 +16,23 @@ Avoid responsibilities...escape reality...chill. Webfilms
 * Logged in and and unlogged in users can view an index page with all videos
 * Films will be displayed based on preferences, some of which were selected by user when creating account, 
   and others would be added based on films viewed by the user. 
-* Each individual video will have a show page that displays details about the film, as well as buttons to "play", "add to queue", and thumb up and thumb down. 
+* Each individual video will have a show page that displays details about the film, as well as buttons to 
+  "play", "add to queue", and thumb up and thumb down(bonus feature). 
 * Hover over video on index page to pop-up the image with a description about the film 
 * A Logged in User can thumb up or thumb down a film, an unlogged in user will not see the thumbs.  
 
-## 4. Video search (3 days) 
+## 4. Genres(1 day)
+* Assign films to a genre, actor or director
+
+## 5. Video search (3 days) 
 * User can search for films based on genre, title
 * Each genre and title have their own index page
 * Search begins as soon as you begin typing, pressing enter/return is not necessary
 
-## 5. Queue(3 days)
+## 6. Queue(3 days)
 * User can CREATE a list to add films
 * User can add additional films or remove films from the list
 * Bonus: sorting feature (alphabetically, user chosen order, year...)
-
-## 6. Genres(1 day)
-* Assign films to a genre, actor or director
 
 ## 7. Production README(1 day)
 
