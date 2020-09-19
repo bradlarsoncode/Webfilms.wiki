@@ -30,22 +30,7 @@ entities: {
      7: {
       	id: 7,
 	email: newuser@fakeemail.com,
-	queue: [4,16]
-    	 }
-     },
-
-    queue: {
-     3:  {
-  	id: 2,
-	userId: 67,
-	title: “Silent Film: The Musical!”,
-	movieId: 33
-     },
-     9: {
-      	id: 8,
-	userId: 3,
-	Title: “Revenge of the Software Enginerds”,
-	movieId: 12
+	queue: []
     	 }
      },
 
