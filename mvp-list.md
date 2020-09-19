@@ -22,7 +22,8 @@ Avoid responsibilities...escape reality...chill. Webfilms
 * A Logged in User can thumb up or thumb down a film, an unlogged in user will not see the thumbs.  
 
 ## 4. Genres(1 day)
-* Assign films to a genre, actor or director
+* Assign films to a genres
+* A film will have multiple genres and genres will have multiple films
 
 ## 5. Video search (3 days) 
 * User can search for films based on genre, title
