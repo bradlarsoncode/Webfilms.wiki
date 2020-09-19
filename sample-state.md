@@ -25,15 +25,15 @@ entities: {
     queue: {
      3:  {
   	id: 2,
-	user_id: 67,
+	userId: 67,
 	title: “Silent Film: The Musical!”,
-	movie_id: 33
+	movieId: 33
      },
      9: {
       	id: 8,
-	user_id: 3,
+	userId: 3,
 	Title: “Revenge of the Software Enginerds”,
-	movie_id: 12
+	movieId: 12
     	 }
      },
 
