@@ -10,10 +10,13 @@ Avoid responsibilities...escape reality...chill. Webfilms
 * New Users can sign up, and existing accounts can login, logout
 * Users without an account can look at site, but if they try to watch a film or click on account profile 
   page, it will prompt them to login or sign up
+* New Users will be prompted, when creating their account, to select genre preferences 
 
 ## 3. All videos index and video show page(3 days)
 * Logged in and and unlogged in users can view an index page with all videos
-* Each individual video will have a show page that gives details about the film as well as watching capabilities
+* Films will be displayed based on preferences, some of which were selected by user when creating account, 
+  and others would be added based on films viewed by the user. 
+* Each individual video will have a show page that displays details about the film, as well as buttons to "play", "add to queue", and thumb up and thumb down. 
 * Hover over video on index page to pop-up the image with a description about the film 
 * A Logged in User can thumb up or thumb down a film, an unlogged in user will not see the thumbs.  
 
