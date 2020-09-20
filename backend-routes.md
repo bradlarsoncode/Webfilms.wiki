@@ -7,6 +7,9 @@
 
 ## ```users```
 * ```POST /api/users``` - Sign up
+* ```GET /api/user/:id``` - User Account info
+* ```EDIT /api/user/:id``` - Edit Account
+* ```DELETE /api/user/:id``` - Delete Account
 
 ### ```session```
 * ```POST /api/session``` - Login
@@ -21,11 +24,9 @@
 * ```GET /api/genres/:id``` - Returns a genre
 
 ### ```queue```
-* ```GET /api/queue``` - Returns film queue
 * ```POST /api/queue/:film_id``` - Adds film to queue
 * ```DELETE /api/queue/:film_id``` - Removes film from queue
 
 ### ```thumbs```
-* ```GET /api/films/:film_id/thumbs``` - Returns thumbs up films
 * ```POST /api/films/:film_id/thumbs``` - Thumbs up a film
 * ```DELETE /api/films/:film_id/thumbs``` -Remove thumb up
