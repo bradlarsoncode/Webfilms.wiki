@@ -9,6 +9,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* index on ```session_token, unique: true```
+
 ### films
 
 | column name | data type | details                         |
@@ -24,19 +26,15 @@
 
 * index on ```title```
 * index on ```genre```
+* index on ```session_token, unique: true```
 
 ### queues
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| movie_id    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-
-* index on ```user_id```
-* index on ```movie_id```
 
 ### thumbs(bonus)
 
