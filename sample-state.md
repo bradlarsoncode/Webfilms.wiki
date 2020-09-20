@@ -27,12 +27,6 @@ entities: {
 	queue: [6, 1]
         }
      },
-     7: {
-      	id: 7,
-	email: newuser@fakeemail.com,
-	queue: []
-    	 }
-     },
 
       genres: {
      12:  {
