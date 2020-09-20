@@ -22,14 +22,10 @@ The proceeding routes, defined in ```App```, will render component between ```Na
 * ```/signup```
     * ```SessionForm```
 
-* ```/users/:userId```
-    * ```User Profile```
-        * ```Thumbs```
-
 * ```/browse/filmId```
     * ```FilmShow```
 
-* ```/browse/genreId```
+* ```/browse/genre```
     * ```GenreShow```
 
 * ```/browse/queue```
@@ -37,3 +33,7 @@ The proceeding routes, defined in ```App```, will render component between ```Na
 
 * ```/search```
     * ```SearchPage```
+
+* ```/users/``` (BONUS)
+    * ```User Profile```
+        * ```Thumbs```
