@@ -25,7 +25,7 @@
 | updated_at  | datetime  | not null                        |
 
 * index on ```title```
-* index on ```genre```
+* index on ```genre_id```
 * index on ```session_token, unique: true```
 
 ### queues
@@ -35,6 +35,16 @@
 | id          | integer   | not null, primary key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+### genres
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* index on ```name```
 
 ### thumbs(bonus)
 
