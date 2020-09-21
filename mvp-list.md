@@ -24,7 +24,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 * Assign films to a genres
 * A film will have multiple genres and genres will have multiple films
 
-## 5. Search landing page (2 days) 
+## 5. Search (2 days) 
 * User can search for films based on genre, title
 * Each genre and title have their own index page
 * Using React's onChange event handler, search returns results as soon as you begin typing
