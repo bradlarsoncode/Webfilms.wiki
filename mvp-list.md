@@ -26,7 +26,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 ## 5. Search (2 days) 
 * User can search for films based on genre, title
-* Each genre and title have their own index page
+* Each genre and title have their own search landing page
 * Using React's onChange event handler, search returns results as soon as you begin typing
 
 ## 6. Queue(2 days)
