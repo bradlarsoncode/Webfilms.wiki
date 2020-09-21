@@ -18,7 +18,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
   "play", "add to queue", and thumb up and thumb down(bonus feature). 
 * Hover over video on index page to pop-up the image with a description about the film 
 * Film's will be display by genres. 
-* A Logged in User can thumb up or thumb down a film.(bonus)  
+* A Logged in User can thumb up or thumb down a film.(***BONUS)  
 
 ## 4. Genres(1 day)
 * Assign films to a genres
@@ -27,7 +27,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 ## 5. Search (2 days) 
 * User can search for films based on genre, title
 * Each genre and title have their own search landing page
-* Using React's onChange event handler, search returns results as soon as you begin typing
+* Implement an autocomplete search feature that incorporates debouncing to allow for autosuggestion search box that reduces the API calls to the server(***BONUS) 
 
 ## 6. Queue(2 days)
 * User can CREATE a list to add films
@@ -37,7 +37,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 ## 7. Production README(1 day)
 
-## 8. User Profile (bonus)
+## 8. User Profile (***BONUS)
 * User can change email and/or password
 * New Users will be prompted, when creating their account, to select genre preferences, which will sort films with that genre to the top of the films index 
 * User can change favorite genres and those genres will be featured at the top of the home index page 
