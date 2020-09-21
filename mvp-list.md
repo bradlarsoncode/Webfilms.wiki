@@ -13,9 +13,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 
 
 ## 3. All videos index and video show page(2 days)
-* Logged in and and unlogged in users can view an index page with all videos
-* Films will be displayed based on preferences, some of which were selected by user when creating account, 
-  and others would be added based on films viewed by the user. 
+* Logged in and and unlogged in users can view an index page with all videos 
 * Each individual video will have a show page that displays details about the film, as well as buttons to 
   "play", "add to queue", and thumb up and thumb down(bonus feature). 
 * Hover over video on index page to pop-up the image with a description about the film 
@@ -43,4 +41,6 @@ Avoid responsibilities...escape reality...chill. Webfilms
 * New Users will be prompted, when creating their account, to select genre preferences, which will sort films with that genre to the top of the films index 
 * User can change favorite genres and those genres will be featured at the top of the home index page 
 * User's thumb up and thumb downs can be viewed
+* Films will be displayed based on preferences, some of which were selected by user when creating account, 
+  and others would be added based on films viewed by the user.
 
