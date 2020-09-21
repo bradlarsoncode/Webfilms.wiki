@@ -32,6 +32,7 @@ Avoid responsibilities...escape reality...chill. Webfilms
 ## 6. Queue(2 days)
 * User can CREATE a list to add films
 * User can add additional films or remove films from the list
+* Accessed via queue show paged link in the nav bar
 * Bonus: sorting feature (alphabetically, user chosen order, year...)
 
 ## 7. Production README(1 day)
