@@ -27,6 +27,6 @@
 * ```POST /api/queue/:film_id``` - Adds film to queue
 * ```DELETE /api/queue/:film_id``` - Removes film from queue
 
-### ```thumbs```
+### ```thumbs```(***BONUS)
 * ```POST /api/films/:film_id/thumbs``` - Thumbs up a film
 * ```DELETE /api/films/:film_id/thumbs``` -Remove thumb up
