@@ -5,7 +5,6 @@ Our components are organized thusly:
 * ```Root```
     * ```App```
         * ```NavBar```
-            * ```Queue```
             * ```Search```
             * ```Account```
         * main component
@@ -14,13 +13,16 @@ Our components are organized thusly:
 The proceeding routes, defined in ```App```, will render component between ```NavBar``` and ```Footer```.
 
 * ```/```
-    * ```FilmIndex```
+    * ```SplashPage```
 
 * ```/login```
     * ```SessionForm```
 
 * ```/signup```
     * ```SessionForm```
+
+* ```/browse```
+    * ```FilmIndex```
 
 * ```/browse/filmId```
     * ```FilmShow```
