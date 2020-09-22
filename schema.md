@@ -27,14 +27,18 @@
 * index on ```title```
 * index on ```genre_id```
 * index on ```session_token, unique: true```
+* ```genre_id``` references ```genres```
 
 ### queues
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+*```user_id``` references ```users```
 
 ### genres
 
