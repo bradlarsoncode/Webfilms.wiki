@@ -5,7 +5,7 @@
 
 ## API Endpoints
 
-## ```users```
+### ```users```
 * ```POST /api/users``` - Sign up
 * ```GET /api/user/:id``` - User Account info
 * ```EDIT /api/user/:id``` - Edit Account
