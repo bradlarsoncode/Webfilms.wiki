@@ -20,7 +20,6 @@
 | year        | integer   | not null                        |
 | rating      | string    | not null                        |
 | description | text      | not null                        |
-| genre_id    | integer   | not null, foreign key, indexed  |
 | created_at  | datetime  | not null                        |
 | updated_at  | datetime  | not null                        |
 
