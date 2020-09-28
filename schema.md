@@ -24,9 +24,7 @@
 | updated_at  | datetime  | not null                        |
 
 * index on ```title```
-* index on ```genre_id```
 * index on ```session_token, unique: true```
-* ```genre_id``` references ```genres```
 
 ### queues
 
