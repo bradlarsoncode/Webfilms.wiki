@@ -19,6 +19,7 @@
 | title       | string    | not null                        |
 | year        | integer   | not null                        |
 | rating      | string    | not null                        |
+| genre       | string    | not null                        |
 | description | text      | not null                        |
 | created_at  | datetime  | not null                        |
 | updated_at  | datetime  | not null                        |
@@ -26,7 +27,7 @@
 * index on ```title```
 * index on ```session_token, unique: true```
 
-### queues
+### queues(bonus)
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -36,16 +37,6 @@
 | updated_at  | datetime  | not null              |
 
 *```user_id``` references ```users```
-
-### genres
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-* index on ```name```
 
 ### thumbs(bonus)
 
