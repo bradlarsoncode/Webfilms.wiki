@@ -19,11 +19,7 @@
 * ```GET /api/films``` - Return all films
 * ```GET /api/films/:id``` - Returns a film
 
-### ```genres```
-* ```GET /api/genres``` - Return all genres
-* ```GET /api/genres/:id``` - Returns a genre
-
-### ```queue```
+### ```queue```(***BONUS)
 * ```POST /api/queue/:film_id``` - Adds film to queue
 * ```DELETE /api/queue/:film_id``` - Removes film from queue
 
