@@ -27,15 +27,12 @@ The proceeding routes, defined in ```App```, will render component between ```Na
 * ```/browse/filmId```
     * ```FilmShow```
 
-* ```/browse/genre```
-    * ```GenreShow```
-
-* ```/browse/queue```
-    * ```UserQueue```
-
 * ```/search```
     * ```SearchPage```
 
 * ```/users/``` (BONUS)
     * ```User Profile```
         * ```Thumbs```
+
+* ```/browse/queue```(BONUS)
+    * ```UserQueue```
